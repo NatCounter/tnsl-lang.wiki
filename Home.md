@@ -1,3 +1,3 @@
-Welcome to the tnsl-lang wiki!
+Welcome to the wiki for the TNSL programming language!
 
-This wiki page will take the place of a spec or website until such a thing is warranted.
+Over the coming month, this wiki will be updated with language specifications, usage, and examples to replace the folder in the git repository.
